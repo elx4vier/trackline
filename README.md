@@ -22,7 +22,7 @@ The current implementation targets one MPRIS media-player D-Bus service; it is n
 
 ## Compatibility
 
-GNOME Shell 50 is the only version currently declared in the extension metadata. Other versions should not be considered supported until they have been tested.
+GNOME Shell 51 is the only version currently declared in the extension metadata. Other versions should not be considered supported until they have been tested.
 
 ## Build and install
 
