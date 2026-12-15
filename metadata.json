@@ -1,0 +1,9 @@
+{
+  "uuid": "trackline@xavier",
+  "name": "Trackline",
+  "description": "Displays the current track and artist in the GNOME top panel, with a playback progress outline. Includes an optional action to copy the displayed track information to the clipboard.",
+  "shell-version": [
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.trackline"
+}

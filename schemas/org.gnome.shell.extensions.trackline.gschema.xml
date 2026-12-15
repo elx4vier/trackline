@@ -1,0 +1,32 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.trackline" path="/org/gnome/shell/extensions/spotify-indicator/">
+    <key name="panel-box" type="s"><default>'left'</default></key>
+    <key name="panel-order" type="i"><default>2</default></key>
+    <key name="text-format" type="s"><default>'title-artist'</default></key>
+    <key name="separator" type="s"><default>'•'</default></key>
+    <key name="long-text" type="s"><default>'scroll'</default></key>
+    <key name="max-width" type="i"><default>0</default></key>
+    <key name="scroll-speed" type="i"><default>30</default></key>
+    <key name="scroll-pause" type="i"><default>3</default></key>
+    <key name="show-icon" type="b"><default>true</default></key>
+    <key name="preset" type="s"><default>'classic'</default></key>
+    <key name="show-progress" type="b"><default>true</default></key>
+    <key name="line-width" type="i"><default>2</default></key>
+    <key name="margin" type="i"><default>3</default></key>
+    <key name="end-lead" type="i"><default>15</default></key>
+    <!-- dim | dim-strong | gray | keep | pause-icon | icon | hide-delay | hide -->
+    <key name="when-paused" type="s"><default>'dim'</default></key>
+    <key name="pause-hide-delay" type="i"><default>30</default></key>
+    <key name="pause-stop-scroll" type="b"><default>false</default></key>
+    <!-- raise | playpause | next | previous | prefs | copy | none -->
+    <key name="left-click" type="s"><default>'raise'</default></key>
+    <key name="double-click" type="s"><default>'none'</default></key>
+    <key name="middle-click" type="s"><default>'playpause'</default></key>
+    <key name="right-click" type="s"><default>'prefs'</default></key>
+    <!-- track | volume | seek | none -->
+    <key name="scroll-action" type="s"><default>'track'</default></key>
+    <!-- obsoleta: migrada para scroll-action -->
+    <key name="scroll-changes-track" type="b"><default>true</default></key>
+    <key name="scroll-invert" type="b"><default>false</default></key>
+  </schema>
+</schemalist>

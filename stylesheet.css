@@ -1,0 +1,43 @@
+#panel .trackline {
+    -natural-hpadding: 0;
+    -minimum-hpadding: 0;
+    padding: 0 4px;
+    border-width: 0;
+}
+
+.trackline-pill {
+    spacing: 8px;
+    padding: 0 15px 0 12px;
+}
+
+/* o fundo e o contorno são desenhados pelo indicador */
+#panel .trackline,
+#panel .trackline:hover,
+#panel .trackline:focus,
+#panel .trackline:active {
+    background-color: transparent;
+    box-shadow: none;
+}
+
+/* separador entre música e artista: cor e tamanho vêm do indicador */
+.trackline-separator {
+    padding: 0 9px;
+}
+
+.trackline-icon {
+    icon-size: 1.25em;
+    -st-icon-style: regular;
+}
+
+/* ícone de pausa é simbólico: assume a cor do texto */
+.trackline-icon.pause {
+    -st-icon-style: symbolic;
+}
+
+.trackline-pill.vertical {
+    padding: 6px;
+}
+
+.trackline-pill.icon-only {
+    padding: 0 10px;
+}
