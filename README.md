@@ -1,6 +1,10 @@
 # Trackline
 
-Trackline displays the current track and artist in the GNOME top panel, with a playback-progress outline. It includes configurable mouse actions, scrolling behavior, appearance presets, and an optional action to copy the displayed track information to the clipboard.
+![Trackline Icon](trackline-icon-512.png)
+
+A GNOME Shell extension that displays the currently playing Spotify track and artist in the top panel.
+
+**Note:** Works exclusively with Spotify.
 
 The current implementation targets one MPRIS media-player D-Bus service; it is not a general-purpose controller for every MPRIS-compatible player.
 
