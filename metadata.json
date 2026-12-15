@@ -5,5 +5,6 @@
   "shell-version": [
     "50"
   ],
+  "url": "https://github.com/elx4vier/trackline"
   "settings-schema": "org.gnome.shell.extensions.trackline"
 }
